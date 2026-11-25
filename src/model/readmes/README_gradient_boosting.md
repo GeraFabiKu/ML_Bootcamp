@@ -9,7 +9,7 @@ Usamos `HistGradientBoostingClassifier`, una versión más rápida de Gradient B
 - `learning_rate = 0.03` (aprendizaje lento, más estable)
 - `max_iter = 300` árboles
 - `max_depth = 2` (árboles muy simples)
-- `min_samples_leaf = 20`
+- `min_samples_leaf = 20` (valor predeterminado de `HistGradientBoostingClassifier`; no se ajustó con GridSearchCV, que solo buscó `learning_rate`, `max_depth` y `max_iter`)
 - `class_weight = "balanced"`
 
 ## Resultados (conjunto de test)
@@ -24,7 +24,7 @@ Usamos `HistGradientBoostingClassifier`, una versión más rápida de Gradient B
 | Accuracy | 0,799 |
 
 ## Puntos fuertes
-- **Mejor F1 (0,52)** de los cuatro modelos: buen equilibrio entre detectar abandonos y no generar falsas alarmas.
+- **F1 más alto (0,52)** de los cuatro modelos, aunque solo supera a la regresión logística (0,49) en 0,03: buen equilibrio entre detectar abandonos y no generar falsas alarmas.
 - Muy buen rendimiento, casi igual al de la regresión logística.
 - Capta relaciones no lineales e interacciones entre variables.
 

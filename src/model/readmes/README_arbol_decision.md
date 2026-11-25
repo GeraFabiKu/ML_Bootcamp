@@ -25,7 +25,7 @@ Hace una serie de preguntas sobre el empleado ("¿hace horas extra?", "¿tiene m
 - Captura relaciones no lineales (por ejemplo, el efecto de las horas extra depende del puesto).
 
 ## Puntos débiles
-- **Es el modelo con peor rendimiento** de los cuatro (AUC 0,72): con una sola estructura de árbol se pierde mucha información.
+- **Es el modelo con peor rendimiento** de los cuatro (AUC 0,715): con una sola estructura de árbol se pierde mucha información.
 - Muy inestable: pequeños cambios en los datos pueden cambiar las ramas.
 - Su precisión (33 %) es la más baja.
 

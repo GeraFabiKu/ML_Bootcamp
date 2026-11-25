@@ -54,6 +54,8 @@ Proyecto ML/
 2. Ejecutar `src/notebooks/limpieza_de_datos/01_EDA_limpieza.ipynb` (genera el dataset limpio).
 3. Ejecutar `src/notebooks/modelos/02_modelos.ipynb` (divide train/test, entrena los modelos y guarda el modelo final).
 
+Versiones verificadas en la auditoría (entorno `auditoria_ml313`): Python 3.13.18, scikit-learn 1.9.1, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1 (no fijado en `requirements.txt`) y joblib 1.6.0. Con estas versiones se reproducen las métricas publicadas.
+
 Los notebooks usan rutas relativas, así que deben ejecutarse desde su propia carpeta (Jupyter lo hace automáticamente al abrirlos).
 
 ## Modelos probados
