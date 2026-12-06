@@ -59,7 +59,7 @@ Proyecto ML/
 2. Ejecutar `src/notebooks/limpieza_de_datos/01_EDA_limpieza.ipynb` (genera el dataset limpio).
 3. Ejecutar `src/notebooks/modelos/02_modelos.ipynb` (divide train/test, entrena los modelos y guarda el modelo final).
 
-Las dependencias del proyecto están especificadas en `requirements.txt`. En el entorno `auditoria_ml313` se verificaron las versiones instaladas de las principales bibliotecas utilizadas y se comprobó que no existían dependencias incompatibles mediante `pip check`.
+Las dependencias del proyecto están especificadas en `requirements.txt`. 
 
 Los notebooks usan rutas relativas, así que deben ejecutarse desde su propia carpeta (Jupyter lo hace automáticamente al abrirlos).
 
