@@ -1,0 +1,156 @@
+{
+  "escenarios": {
+    "A": {
+      "media_roc_auc": 0.8312163850635665,
+      "sd_muestral_roc_auc": 0.03240896651603135,
+      "media_pr_auc": 0.6299879800823096,
+      "sd_muestral_pr_auc": 0.06322647598281746,
+      "recall_media": 0.7368421052631579,
+      "precision_media": 0.3740902999288924,
+      "f1_media": 0.49449494057788995,
+      "columnas_transformadas": 51,
+      "predictores_originales": 30
+    },
+    "B": {
+      "media_roc_auc": 0.836338404078185,
+      "sd_muestral_roc_auc": 0.031619848215599655,
+      "media_pr_auc": 0.6375426891367006,
+      "sd_muestral_pr_auc": 0.06500548009567848,
+      "recall_media": 0.7421052631578947,
+      "precision_media": 0.38644384784352004,
+      "f1_media": 0.506020410810921,
+      "columnas_transformadas": 51,
+      "predictores_originales": 30
+    },
+    "C": {
+      "media_roc_auc": 0.8287316121406423,
+      "sd_muestral_roc_auc": 0.033854550921882116,
+      "media_pr_auc": 0.6270714920447202,
+      "sd_muestral_pr_auc": 0.06524919270357057,
+      "recall_media": 0.7368421052631579,
+      "precision_media": 0.36984503821514325,
+      "f1_media": 0.4900940552879007,
+      "columnas_transformadas": 52,
+      "predictores_originales": 30
+    },
+    "D": {
+      "media_roc_auc": 0.8351867593919424,
+      "sd_muestral_roc_auc": 0.03423748139818428,
+      "media_pr_auc": 0.6369777937144174,
+      "sd_muestral_pr_auc": 0.06561929279734141,
+      "recall_media": 0.7421052631578947,
+      "precision_media": 0.38731255115476315,
+      "f1_media": 0.5067877813561543,
+      "columnas_transformadas": 52,
+      "predictores_originales": 30
+    }
+  },
+  "comparaciones_pareadas": {
+    "B_vs_A": {
+      "comparacion": "B - A",
+      "diferencias_roc_por_pliegue": [
+        0.0074428495481126955,
+        0.0026716537536737306,
+        -0.0025380710659898,
+        0.008282126636387943,
+        0.009751536200908517
+      ],
+      "media_roc": 0.005122019014618617,
+      "sd_muestral_roc": 0.005037018807777014,
+      "positivas_de_5": 4,
+      "sensibilidad": {
+        "media_>=_0.002": true,
+        "media_>=_0.010": false
+      },
+      "diferencias_pr_por_pliegue": [
+        0.013860209185884487,
+        -0.001429059175040659,
+        0.01097930459084362,
+        -0.008200232578920774,
+        0.022563323249188638
+      ],
+      "media_pr": 0.0075547090543910626,
+      "criterio_PR_no_deterioro": true
+    },
+    "C_vs_A": {
+      "comparacion": "C - A",
+      "diferencias_roc_por_pliegue": [
+        0.00013290802764487353,
+        -0.0010686615014692258,
+        -0.0037403152551428454,
+        0.0004007480630510152,
+        -0.008148543948704234
+      ],
+      "media_roc": -0.002484772922924083,
+      "sd_muestral_roc": 0.0035650576873982446,
+      "positivas_de_5": 2,
+      "sensibilidad": {
+        "media_>=_0.002": false,
+        "media_>=_0.010": false
+      },
+      "diferencias_pr_por_pliegue": [
+        0.006171722826166515,
+        -0.0068058277237551534,
+        0.0001428624218622332,
+        0.0004259353351557804,
+        -0.014517133047375563
+      ],
+      "media_pr": -0.0029164880375892378,
+      "criterio_PR_no_deterioro": true
+    },
+    "D_vs_A": {
+      "comparacion": "D - A",
+      "diferencias_roc_por_pliegue": [
+        0.010233918128654818,
+        0.002003740315255298,
+        -0.0006679134384183216,
+        0.009751536200908406,
+        -0.001469409564520352
+      ],
+      "media_roc": 0.003970374328375969,
+      "sd_muestral_roc": 0.0056485933002165525,
+      "positivas_de_5": 3,
+      "sensibilidad": {
+        "media_>=_0.002": true,
+        "media_>=_0.010": false
+      },
+      "diferencias_pr_por_pliegue": [
+        0.0143222407537823,
+        -0.0017831139004946817,
+        0.012862768035354688,
+        0.0016498227768529938,
+        0.007897350495044364
+      ],
+      "media_pr": 0.006989813632107933,
+      "criterio_PR_no_deterioro": true
+    },
+    "D_vs_B": {
+      "comparacion": "D - B",
+      "diferencias_roc_por_pliegue": [
+        0.002791068580542122,
+        -0.0006679134384184326,
+        0.0018701576275714782,
+        0.001469409564520463,
+        -0.011220945765428869
+      ],
+      "media_roc": -0.0011516446862426476,
+      "sd_muestral_roc": 0.005769987492549675,
+      "positivas_de_5": 3,
+      "sensibilidad": {
+        "media_>=_0.002": false,
+        "media_>=_0.010": false
+      }
+    }
+  },
+  "decision": {
+    "escenario_seleccionado": "B",
+    "motivo": "D no se selecciona; B es el mejor individual que cumple criterios",
+    "mejor_individual_BC": "B",
+    "criterios": {
+      "B": true,
+      "C": false,
+      "D": false
+    },
+    "D_mejora_frente_mejor_individual_ge_0_005": false
+  }
+}

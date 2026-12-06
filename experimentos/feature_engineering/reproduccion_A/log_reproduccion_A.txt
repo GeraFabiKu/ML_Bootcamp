@@ -1,0 +1,11 @@
+=== Reproducción escenario A ===
+Python 3.13.18 | scikit-learn 1.9.1 | pandas 3.0.5 | numpy 2.5.3 | scipy 1.18.1 | joblib 1.6.0
+Estructura: {'filas_dataset': 1470, 'predictores': 30, 'numericas': 23, 'categoricas': 7, 'filas_train': 1176, 'abandono_train_proporcion': 0.162, 'train_csv_filas_columnas': [1176, 31], 'train_csv_coincide_X': True, 'train_csv_coincide_y': True, 'columnas_tras_preprocesado': 51}
+Pliegue 1: train=940 val=236 positivos_val=38 ROC AUC=0.804492
+Pliegue 2: train=941 val=235 positivos_val=38 ROC AUC=0.816725
+Pliegue 3: train=941 val=235 positivos_val=38 ROC AUC=0.851322
+Pliegue 4: train=941 val=235 positivos_val=38 ROC AUC=0.878173
+Pliegue 5: train=941 val=235 positivos_val=38 ROC AUC=0.805370
+Media ROC AUC CV = 0.831216 | desviación típica muestral = 0.032409
+Referencia = 0.831216 | diferencia = +0.000000
+Archivos originales alterados: ninguno
