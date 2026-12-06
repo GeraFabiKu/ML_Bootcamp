@@ -1,0 +1,343 @@
+{
+  "principal": {
+    "C": [
+      {
+        "escenario": "C",
+        "semilla": 42,
+        "pliegue": 1,
+        "mediana_global": 4988.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6304.0,
+          "Laboratory Technician": 2938.0,
+          "Research Scientist": 2816.5,
+          "Manufacturing Director": 6440.5,
+          "Healthcare Representative": 6833.0,
+          "Manager": 17435.0,
+          "Research Director": 16598.0,
+          "Sales Representative": 2413.0,
+          "Human Resources": 2942.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 220,
+          "Laboratory Technician": 172,
+          "Research Scientist": 172,
+          "Manufacturing Director": 90,
+          "Healthcare Representative": 83,
+          "Manager": 66,
+          "Research Director": 51,
+          "Sales Representative": 49,
+          "Human Resources": 37
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "C",
+        "semilla": 42,
+        "pliegue": 2,
+        "mediana_global": 4968.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6349.0,
+          "Laboratory Technician": 2867.0,
+          "Research Scientist": 2880.5,
+          "Manufacturing Director": 6415.5,
+          "Healthcare Representative": 7484.0,
+          "Manager": 17048.0,
+          "Sales Representative": 2402.0,
+          "Research Director": 16612.5,
+          "Human Resources": 3195.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 219,
+          "Laboratory Technician": 181,
+          "Research Scientist": 176,
+          "Manufacturing Director": 92,
+          "Healthcare Representative": 81,
+          "Manager": 63,
+          "Sales Representative": 50,
+          "Research Director": 46,
+          "Human Resources": 33
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "C",
+        "semilla": 42,
+        "pliegue": 3,
+        "mediana_global": 5055.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6214.0,
+          "Research Scientist": 2956.0,
+          "Laboratory Technician": 2837.0,
+          "Manufacturing Director": 6434.0,
+          "Healthcare Representative": 6812.0,
+          "Manager": 17465.0,
+          "Research Director": 15889.5,
+          "Sales Representative": 2579.0,
+          "Human Resources": 5055.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 221,
+          "Research Scientist": 185,
+          "Laboratory Technician": 169,
+          "Manufacturing Director": 93,
+          "Healthcare Representative": 91,
+          "Manager": 65,
+          "Research Director": 46,
+          "Sales Representative": 43,
+          "Human Resources": 28
+        },
+        "puestos_con_respaldo": {
+          "Human Resources": 28
+        },
+        "filas_train_con_respaldo": 28,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 13,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "C",
+        "semilla": 42,
+        "pliegue": 4,
+        "mediana_global": 5067.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6214.0,
+          "Research Scientist": 2875.0,
+          "Laboratory Technician": 2794.0,
+          "Manufacturing Director": 6279.5,
+          "Healthcare Representative": 6812.0,
+          "Manager": 17057.0,
+          "Research Director": 16612.5,
+          "Sales Representative": 2444.5,
+          "Human Resources": 2956.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 211,
+          "Research Scientist": 173,
+          "Laboratory Technician": 171,
+          "Manufacturing Director": 90,
+          "Healthcare Representative": 89,
+          "Manager": 68,
+          "Research Director": 56,
+          "Sales Representative": 48,
+          "Human Resources": 35
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "C",
+        "semilla": 42,
+        "pliegue": 5,
+        "mediana_global": 4999.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6334.0,
+          "Research Scientist": 2934.0,
+          "Laboratory Technician": 3034.0,
+          "Healthcare Representative": 6822.5,
+          "Manufacturing Director": 6162.0,
+          "Manager": 17083.5,
+          "Research Director": 16413.0,
+          "Sales Representative": 2444.5,
+          "Human Resources": 2863.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 221,
+          "Research Scientist": 174,
+          "Laboratory Technician": 167,
+          "Healthcare Representative": 88,
+          "Manufacturing Director": 87,
+          "Manager": 70,
+          "Research Director": 53,
+          "Sales Representative": 50,
+          "Human Resources": 31
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      }
+    ],
+    "D": [
+      {
+        "escenario": "D",
+        "semilla": 42,
+        "pliegue": 1,
+        "mediana_global": 4988.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6304.0,
+          "Laboratory Technician": 2938.0,
+          "Research Scientist": 2816.5,
+          "Manufacturing Director": 6440.5,
+          "Healthcare Representative": 6833.0,
+          "Manager": 17435.0,
+          "Research Director": 16598.0,
+          "Sales Representative": 2413.0,
+          "Human Resources": 2942.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 220,
+          "Laboratory Technician": 172,
+          "Research Scientist": 172,
+          "Manufacturing Director": 90,
+          "Healthcare Representative": 83,
+          "Manager": 66,
+          "Research Director": 51,
+          "Sales Representative": 49,
+          "Human Resources": 37
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "D",
+        "semilla": 42,
+        "pliegue": 2,
+        "mediana_global": 4968.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6349.0,
+          "Laboratory Technician": 2867.0,
+          "Research Scientist": 2880.5,
+          "Manufacturing Director": 6415.5,
+          "Healthcare Representative": 7484.0,
+          "Manager": 17048.0,
+          "Sales Representative": 2402.0,
+          "Research Director": 16612.5,
+          "Human Resources": 3195.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 219,
+          "Laboratory Technician": 181,
+          "Research Scientist": 176,
+          "Manufacturing Director": 92,
+          "Healthcare Representative": 81,
+          "Manager": 63,
+          "Sales Representative": 50,
+          "Research Director": 46,
+          "Human Resources": 33
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "D",
+        "semilla": 42,
+        "pliegue": 3,
+        "mediana_global": 5055.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6214.0,
+          "Research Scientist": 2956.0,
+          "Laboratory Technician": 2837.0,
+          "Manufacturing Director": 6434.0,
+          "Healthcare Representative": 6812.0,
+          "Manager": 17465.0,
+          "Research Director": 15889.5,
+          "Sales Representative": 2579.0,
+          "Human Resources": 5055.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 221,
+          "Research Scientist": 185,
+          "Laboratory Technician": 169,
+          "Manufacturing Director": 93,
+          "Healthcare Representative": 91,
+          "Manager": 65,
+          "Research Director": 46,
+          "Sales Representative": 43,
+          "Human Resources": 28
+        },
+        "puestos_con_respaldo": {
+          "Human Resources": 28
+        },
+        "filas_train_con_respaldo": 28,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 13,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "D",
+        "semilla": 42,
+        "pliegue": 4,
+        "mediana_global": 5067.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6214.0,
+          "Research Scientist": 2875.0,
+          "Laboratory Technician": 2794.0,
+          "Manufacturing Director": 6279.5,
+          "Healthcare Representative": 6812.0,
+          "Manager": 17057.0,
+          "Research Director": 16612.5,
+          "Sales Representative": 2444.5,
+          "Human Resources": 2956.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 211,
+          "Research Scientist": 173,
+          "Laboratory Technician": 171,
+          "Manufacturing Director": 90,
+          "Healthcare Representative": 89,
+          "Manager": 68,
+          "Research Director": 56,
+          "Sales Representative": 48,
+          "Human Resources": 35
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      },
+      {
+        "escenario": "D",
+        "semilla": 42,
+        "pliegue": 5,
+        "mediana_global": 4999.0,
+        "medianas_por_puesto": {
+          "Sales Executive": 6334.0,
+          "Research Scientist": 2934.0,
+          "Laboratory Technician": 3034.0,
+          "Healthcare Representative": 6822.5,
+          "Manufacturing Director": 6162.0,
+          "Manager": 17083.5,
+          "Research Director": 16413.0,
+          "Sales Representative": 2444.5,
+          "Human Resources": 2863.0
+        },
+        "n_por_puesto": {
+          "Sales Executive": 221,
+          "Research Scientist": 174,
+          "Laboratory Technician": 167,
+          "Healthcare Representative": 88,
+          "Manufacturing Director": 87,
+          "Manager": 70,
+          "Research Director": 53,
+          "Sales Representative": 50,
+          "Human Resources": 31
+        },
+        "puestos_con_respaldo": {},
+        "filas_train_con_respaldo": 0,
+        "puestos_no_vistos_en_validacion": {},
+        "filas_validacion_con_respaldo": 0,
+        "verificacion_mediana_desde_entrenamiento": true
+      }
+    ]
+  },
+  "nota": "Registros por pliegue de IRP. Las medianas se verificaron recalculándolas solo con el entrenamiento de cada pliegue."
+}

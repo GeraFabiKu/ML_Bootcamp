@@ -1,0 +1,16 @@
+=== Experimento de Feature Engineering ===
+Comprobaciones previas: {"columnas_predictoras": 30, "numericas": 23, "categoricas": 7, "nombres_columnas_ok": true, "filas_train": 1176, "abandono_proporcion": 0.1616, "MonthlyIncome_positivo_finito": true, "JobRole_tipos": ["str"], "JobRole_nulos": 0}
+Estructura A: {'orden_pasos': ['prep', 'lr'], 'bloques_ColumnTransformer': ['StandardScaler', 'OneHotEncoder'], 'irp_antes_de_ColumnTransformer': True, 'irp_dentro_de_ColumnTransformer': False, 'log_antes_de_ColumnTransformer': True}
+Estructura B: {'orden_pasos': ['log', 'prep', 'lr'], 'bloques_ColumnTransformer': ['StandardScaler', 'OneHotEncoder'], 'irp_antes_de_ColumnTransformer': True, 'irp_dentro_de_ColumnTransformer': False, 'log_antes_de_ColumnTransformer': True}
+Estructura C: {'orden_pasos': ['irp', 'prep', 'lr'], 'bloques_ColumnTransformer': ['StandardScaler', 'OneHotEncoder'], 'irp_antes_de_ColumnTransformer': True, 'irp_dentro_de_ColumnTransformer': False, 'log_antes_de_ColumnTransformer': True}
+Estructura D: {'orden_pasos': ['irp', 'log', 'prep', 'lr'], 'bloques_ColumnTransformer': ['StandardScaler', 'OneHotEncoder'], 'irp_antes_de_ColumnTransformer': True, 'irp_dentro_de_ColumnTransformer': False, 'log_antes_de_ColumnTransformer': True}
+A (semilla 42): ROC AUC por pliegue = [0.804492, 0.816725, 0.851322, 0.878173, 0.80537]
+B (semilla 42): ROC AUC por pliegue = [0.811935, 0.819396, 0.848784, 0.886455, 0.815122]
+C (semilla 42): ROC AUC por pliegue = [0.804625, 0.815656, 0.847582, 0.878573, 0.797221]
+D (semilla 42): ROC AUC por pliegue = [0.814726, 0.818728, 0.850655, 0.887924, 0.803901]
+Control de reproducción: media A = 0.831216385, referencia = 0.831216385, diferencia = +6.36e-11
+Decisión (regla aprobada): {'escenario_seleccionado': 'B', 'motivo': 'D no se selecciona; B es el mejor individual que cumple criterios', 'mejor_individual_BC': 'B', 'criterios': {'B': True, 'C': False, 'D': False}, 'D_mejora_frente_mejor_individual_ge_0_005': False}
+Robustez semilla 43: A=0.830316  B d=+0.0035 (4/5+)  C d=-0.0005 (1/5+)  D d=+0.0044 (5/5+)
+Robustez semilla 44: A=0.827058  B d=+0.0051 (4/5+)  C d=-0.0016 (2/5+)  D d=+0.0034 (3/5+)
+Robustez semilla 45: A=0.834165  B d=+0.0049 (4/5+)  C d=-0.0001 (2/5+)  D d=+0.0051 (4/5+)
+Robustez semilla 46: A=0.834764  B d=+0.0043 (4/5+)  C d=-0.0005 (2/5+)  D d=+0.0047 (4/5+)

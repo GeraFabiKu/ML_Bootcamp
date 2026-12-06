@@ -1,0 +1,135 @@
+{
+  "fecha_ejecucion": "2026-12-04",
+  "datos": "src/data/train.csv",
+  "train_sha256": "ebe23442c2252909ee4ef5b00de33e50f16bebf2e62c2f7ece1e5f8b2a100d19",
+  "test_consultado": false,
+  "modelo": {
+    "clase": "LogisticRegression",
+    "C": 0.1,
+    "class_weight": "balanced",
+    "max_iter": 2000
+  },
+  "validacion_principal": {
+    "splitter": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "robustez": {
+    "semillas": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "separada_de_la_decision": true
+  },
+  "umbral_UMBRAL_MINIMO": 30,
+  "escenarios": {
+    "A": {
+      "orden_pasos": [
+        "prep",
+        "lr"
+      ],
+      "bloques_ColumnTransformer": [
+        "StandardScaler",
+        "OneHotEncoder"
+      ],
+      "irp_antes_de_ColumnTransformer": true,
+      "irp_dentro_de_ColumnTransformer": false,
+      "log_antes_de_ColumnTransformer": true
+    },
+    "B": {
+      "orden_pasos": [
+        "log",
+        "prep",
+        "lr"
+      ],
+      "bloques_ColumnTransformer": [
+        "StandardScaler",
+        "OneHotEncoder"
+      ],
+      "irp_antes_de_ColumnTransformer": true,
+      "irp_dentro_de_ColumnTransformer": false,
+      "log_antes_de_ColumnTransformer": true
+    },
+    "C": {
+      "orden_pasos": [
+        "irp",
+        "prep",
+        "lr"
+      ],
+      "bloques_ColumnTransformer": [
+        "StandardScaler",
+        "OneHotEncoder"
+      ],
+      "irp_antes_de_ColumnTransformer": true,
+      "irp_dentro_de_ColumnTransformer": false,
+      "log_antes_de_ColumnTransformer": true
+    },
+    "D": {
+      "orden_pasos": [
+        "irp",
+        "log",
+        "prep",
+        "lr"
+      ],
+      "bloques_ColumnTransformer": [
+        "StandardScaler",
+        "OneHotEncoder"
+      ],
+      "irp_antes_de_ColumnTransformer": true,
+      "irp_dentro_de_ColumnTransformer": false,
+      "log_antes_de_ColumnTransformer": true
+    }
+  },
+  "entorno": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "plataforma": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+  },
+  "git_antes": {
+    "commit": "3f4d878ac1d0271ab99d8c48425881327735da02",
+    "rama": "feature/feature-engineering"
+  },
+  "git_despues": {
+    "commit": "3f4d878ac1d0271ab99d8c48425881327735da02",
+    "rama": "feature/feature-engineering"
+  },
+  "hashes_antes": {
+    "src/data/IBM-hr-attrition-limpio.csv": "e93adf544a4cf92e1ee659433bbfa6e9ff2158056c4ab273261101357c061eeb",
+    "src/data/train.csv": "ebe23442c2252909ee4ef5b00de33e50f16bebf2e62c2f7ece1e5f8b2a100d19",
+    "src/data/test.csv": "1b1b2cade2724069762bc0157c63b85ad0c1e3b69e5a4d5a8ef6b9a3eed76be2",
+    "src/model/production/modelo_final.joblib": "fcabae3a0ab4a0e2f55d3586dfc6e27018e9e5868f15cd34aa14863cc0b6ba25",
+    "src/notebooks/modelos/02_modelos.ipynb": "6e2c8843436015da9676b865898987069cbfa4484bd94b79d3065451fb76af0c",
+    "src/utils/funciones.py": "dd001204853de3c3893c4868a747358beb6baf9d55f9e77bc93b7a39f9b8d67e",
+    "requirements.txt": "d89d1a7999e8bae73ccb15e9d2ffe4136eff1a9ad0a825b119d7e240f9ef09e3"
+  },
+  "hashes_despues": {
+    "src/data/IBM-hr-attrition-limpio.csv": "e93adf544a4cf92e1ee659433bbfa6e9ff2158056c4ab273261101357c061eeb",
+    "src/data/train.csv": "ebe23442c2252909ee4ef5b00de33e50f16bebf2e62c2f7ece1e5f8b2a100d19",
+    "src/data/test.csv": "1b1b2cade2724069762bc0157c63b85ad0c1e3b69e5a4d5a8ef6b9a3eed76be2",
+    "src/model/production/modelo_final.joblib": "fcabae3a0ab4a0e2f55d3586dfc6e27018e9e5868f15cd34aa14863cc0b6ba25",
+    "src/notebooks/modelos/02_modelos.ipynb": "6e2c8843436015da9676b865898987069cbfa4484bd94b79d3065451fb76af0c",
+    "src/utils/funciones.py": "dd001204853de3c3893c4868a747358beb6baf9d55f9e77bc93b7a39f9b8d67e",
+    "requirements.txt": "d89d1a7999e8bae73ccb15e9d2ffe4136eff1a9ad0a825b119d7e240f9ef09e3"
+  },
+  "alterados": [],
+  "comprobaciones_previas": {
+    "columnas_predictoras": 30,
+    "numericas": 23,
+    "categoricas": 7,
+    "nombres_columnas_ok": true,
+    "filas_train": 1176,
+    "abandono_proporcion": 0.1616,
+    "MonthlyIncome_positivo_finito": true,
+    "JobRole_tipos": [
+      "str"
+    ],
+    "JobRole_nulos": 0
+  }
+}
