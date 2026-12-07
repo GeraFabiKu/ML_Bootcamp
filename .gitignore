@@ -5,8 +5,7 @@ Thumbs.db
 *.tmp
 Notebook/Guia ML/
 
-# Archivos locales privados retirados del seguimiento de Git (Fase A, 2026-12-07).
-# Permanecen en el disco local y no deben incorporarse a ningun commit.
+# Archivos locales excluidos del control de versiones
 /experimentos/feature_engineering/cierre_academico/matriz_trazabilidad_feature_engineering.md
 /experimentos/feature_engineering/reproduccion_A/log_reproduccion_A.txt
 

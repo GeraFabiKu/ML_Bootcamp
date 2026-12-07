@@ -115,4 +115,4 @@ Este experimento no constituye una mejora concluyente ni una validación externa
 - El test ya fue observado en análisis previos. Cualquier evaluación final será confirmatoria. No se ha realizado una evaluación final en test.
 - Técnicas: el transformador no valida el tipo de `JobRole`, acepta booleanos como valores numéricos y debe colocarse antes del `ColumnTransformer`. Los archivos del proyecto no registran el motivo de esa disposición.
 
-Documentación de cierre académico: `cierre_academico/` (memoria y resumen ejecutivo). La matriz de trazabilidad no forma parte del repositorio público: se conserva como copia local privada fuera de Git.
+Documentación de cierre académico: `cierre_academico/` (memoria y resumen ejecutivo). Esta documentación cubre el diseño, los resultados y el cierre académico del experimento.
