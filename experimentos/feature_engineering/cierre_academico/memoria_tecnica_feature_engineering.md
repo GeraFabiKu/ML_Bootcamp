@@ -3,7 +3,7 @@
 **Proyecto:** People Analytics AI. Predicción de rotación de empleados.
 **Tipo de documento:** cierre académico del experimento.
 **Fecha:** 2026-12-04.
-**Rama:** `feature/feature-engineering`, creada desde `main` en el commit `3f4d878`.
+**Trazabilidad histórica:** experimento desarrollado inicialmente en la rama `feature/feature-engineering`, creada desde `main` en el commit `3f4d878`.
 **Carácter:** experimento independiente y no oficial. El modelo de producción no se ha modificado.
 **Datos:** IBM HR Analytics, conjunto de datos ficticio con 1.470 registros. Las conclusiones son metodológicas y no describen una organización real.
 
@@ -121,8 +121,6 @@ $$
 6. **Prueba de validación cruzada.** `test_modificar_validacion_no_cambia_medianas_de_entrenamiento` reproduce el análisis en los cinco pliegues con datos sintéticos. Modifica los valores y los puestos de validación, y comprueba que las medianas aprendidas de cada pliegue no cambian.
 7. **Instrumentación.** La clase `IRPEspia` registra lo que aprende cada `fit()`. Permite comprobar que cada pliegue se ajusta exactamente una vez, con sus índices de entrenamiento.
 
-**Control negativo.** Durante el desarrollo de los transformadores se comprobó, sin generar un archivo, que una variante deliberadamente contaminada, que ajusta con validación, sí es detectada por las pruebas. Esa comprobación no se conservó como archivo del repositorio, por lo que no puede repetirse con los archivos actuales. Debe presentarse como comprobación previa realizada durante el desarrollo y no como prueba permanente del repositorio.
-
 **Limitaciones del control de fuga.** El control se refiere a la fuga de preprocesamiento. No afirma que el dataset esté libre de fuga conceptual o temporal (sección 11).
 
 La lectura del código identificó además tres puntos que la memoria debe conocer:
@@ -137,8 +135,8 @@ Estos puntos no afectan a los resultados presentados en la medida en que el tipo
 - Los experimentos cargaron exclusivamente `src/data/train.csv`. El archivo `test.csv` no se utilizó para entrenar, seleccionar variables, ajustar hiperparámetros ni evaluar modelos. Sus bytes sí se leyeron exclusivamente para calcular su SHA-256 y verificar la integridad del archivo, sin utilizar su contenido como datos analíticos.
 - La ejecución se hizo con Python 3.13.18 en un entorno aislado creado fuera del proyecto, con scikit-learn 1.9.1, pandas 3.0.5, numpy 2.5.3, scipy 1.18.1 y joblib 1.6.0.
 - Antes de ejecutar, el script comprobó la estructura de columnas, la ausencia de `Estado` y `Abandono` entre los predictores, la positividad de `MonthlyIncome` y la ausencia de nulos en `JobRole`.
-- La reproducción de A coincide con la referencia previa de validación cruzada (diferencia de 6,4·10⁻¹¹).
-- Los archivos originales del proyecto no se modificaron. Sus hashes coinciden con los registrados antes de la ejecución.
+- La validación cruzada de A coincide con la referencia de validación cruzada (diferencia de 6,4·10⁻¹¹).
+- Durante la ejecución no se registró ninguna modificación de los archivos originales del proyecto.
 - La decisión la calculó el script con la regla registrada antes de ejecutar (D-017), y coincide con la decisión documentada.
 
 ## 9. Resultados
@@ -246,4 +244,4 @@ Las cifras y el estado de los documentos de esta carpeta corresponden a la fecha
 - El número de pruebas unitarias y de validación cruzada es 36 (`experimentos/feature_engineering/tests/test_transformadores.py`).
 - Las observaciones de Human Resources por pliegue son 37, 33, 28, 35 y 31 (`resultados/registro_irp.json`). La cifra de unas 33 observaciones que aparece en el registro de decisiones es una estimación previa a la ejecución.
 - La cifra de un cambio de hasta un 14 % en la mediana con submuestras del 80 % procede del registro de decisiones y no se ha recalculado.
-- La reproducción de A, la ejecución de los escenarios A, B, C y D y el análisis de robustez están completados. La evaluación final en test está pendiente.
+- La validación cruzada de A, la ejecución de los escenarios A, B, C y D y el análisis de robustez están completados. No se ha realizado la evaluación final en test.

@@ -45,9 +45,8 @@ Proyecto ML/
 ├── experimentos/
 │   └── feature_engineering/              # etapa FE complementaria (experimental; ver sección propia)
 ├── Notebook/
-│   ├── Idea/
-│   │   └── Definicion_ML.ipynb           # definición del proyecto
-│   └── Guia ML/                          # material del curso (no se sube)
+│   └── Idea/
+│       └── Definicion_ML.ipynb           # definición del proyecto
 ├── Presentación/
 │   └── Presentacion_People_Analytics_Defensa_Final.pptx   # presentación oficial (v4)
 ├── requirements.txt

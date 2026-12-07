@@ -1,6 +1,6 @@
 """Ejecución controlada de A, B, C y D (solo validación cruzada sobre train.csv).
 
-- Usa train.csv (verificado como idéntico al entrenamiento de A). test.csv no se carga como conjunto analítico ni se utiliza para entrenar, seleccionar variables, ajustar hiperparámetros o evaluar; sus bytes se leen solo para calcular su SHA-256 de integridad. No genera particiones de test.
+- Usa train.csv, que coincide con el entrenamiento del escenario A. test.csv no se carga como conjunto analítico ni se utiliza para entrenar, seleccionar variables, ajustar hiperparámetros o evaluar; sus bytes se leen solo para calcular su SHA-256. No genera particiones de test.
 - Modelo fijo: LogisticRegression(C=0.1, class_weight="balanced", max_iter=2000).
 - Validación principal: StratifiedKFold(5, shuffle=True, random_state=42). Robustez: semillas 43 a 46, por separado.
 - Los transformadores se ajustan dentro de cada pliegue, solo con su entrenamiento.
@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 TRAIN = os.path.join(REPO, "src", "data", "train.csv")
 TR_PATH = os.path.join(REPO, "src", "utils", "feature_engineering", "transformadores.py")
-REF_A = 0.831216385  # media CV de A verificada frente a la referencia previa
+REF_A = 0.831216385  # media de validación cruzada de A, usada como referencia del control
 MI, JR, IRPN, LOGN = "MonthlyIncome", "JobRole", "IngresoRelativoPuesto", "LogIngreso"
 CAT = ["BusinessTravel", "Department", "EducationField", "Gender", "JobRole", "MaritalStatus", "OverTime"]
 SEEDS_ROBUSTEZ = [43, 44, 45, 46]

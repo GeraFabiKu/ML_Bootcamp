@@ -2,7 +2,7 @@
 
 **Proyecto:** People Analytics AI. Predicción de rotación de empleados.
 **Datos:** IBM HR Analytics, conjunto ficticio de 1.470 registros. Entrenamiento de 1.176 registros, con 190 positivos (16,16 %).
-**Fecha:** 2026-12-04. **Rama:** `feature/feature-engineering`, commit base `3f4d878`.
+**Fecha:** 2026-12-04. **Trazabilidad histórica:** experimento desarrollado inicialmente en la rama `feature/feature-engineering`, con commit base `3f4d878`.
 
 ## Problema
 

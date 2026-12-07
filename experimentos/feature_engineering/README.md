@@ -1,7 +1,6 @@
 # Experimento de Feature Engineering (NO OFICIAL)
 
-**Estado:** reproducción de A completada; escenarios A, B, C y D ejecutados con validación cruzada de cinco pliegues sobre `train.csv`; escenario B seleccionado conforme a la regla fijada antes de ejecutar; la mejora es modesta y no equivale a una validación externa. El test ya se había observado en análisis previos; no se usó para seleccionar escenarios y su evaluación final no se ha ejecutado. La documentación de cierre académico está disponible en `cierre_academico/`.
-**Rama:** `feature/feature-engineering`, creada desde `main` en el commit `3f4d878ac1d0271ab99d8c48425881327735da02`.
+**Estado:** validación cruzada de A y escenarios A, B, C y D ejecutados con validación cruzada de cinco pliegues sobre `train.csv`; escenario B seleccionado conforme a la regla fijada antes de ejecutar; la mejora es modesta y no equivale a una validación externa. El test ya se había observado en análisis previos; no se usó para seleccionar escenarios y su evaluación final no se ha ejecutado. La documentación de cierre académico está disponible en `cierre_academico/`.
 **Fecha de creación de esta carpeta:** 2026-12-04. **Última actualización documental:** 2026-12-06.
 
 ## Qué es esta carpeta
@@ -25,7 +24,7 @@ El experimento responde a la carencia de creación de variables recogida en el r
 
 | Ruta | Contenido |
 |---|---|
-| `src/notebooks/feature_engineering/` | Sin notebooks: solo contiene este README. No se ha creado ni ejecutado ningún notebook experimental; los experimentos se ejecutaron con un script |
+| `src/notebooks/feature_engineering/` | Sin notebooks: solo contiene este README. No se ha creado ni ejecutado ningún notebook experimental; los experimentos se ejecutaron con scripts |
 | `src/utils/feature_engineering/` | Transformadores propios `LogIngreso` e `IngresoRelativoPuesto`, con pruebas unitarias |
 | `experimentos/feature_engineering/` | Documentación, registro de decisiones, script y resultados (este directorio); documentación de cierre en `cierre_academico/` |
 
@@ -85,7 +84,7 @@ El test no se utiliza en ninguna de estas decisiones.
 
 **Regla general:** si una variable no cumple los criterios, se documenta el resultado negativo y se descarta. No se buscan otras fórmulas hasta conseguir una mejora.
 
-**Test:** se evalúa una sola vez, al final, solo para el escenario seleccionado por la validación principal. El test ya fue observado en análisis previos, así que la evaluación final es confirmatoria. La reproducción del escenario A solo comprobó la validación cruzada y su ROC AUC de referencia (0,831216). No se han recalculado las métricas de test. Las métricas históricas de test se conservan como referencia documental, pero no se utilizan para seleccionar escenarios ni para modificar el diseño experimental.
+**Test:** se evalúa una sola vez, al final, solo para el escenario seleccionado por la validación principal. El test ya fue observado en análisis previos, así que la evaluación final es confirmatoria. La validación cruzada del escenario A se contrastó con su ROC AUC de referencia (0,831216). No se han recalculado las métricas de test. Las métricas históricas de test se conservan como referencia documental, pero no se utilizan para seleccionar escenarios ni para modificar el diseño experimental.
 
 ## Registro para futuras ejecuciones
 
@@ -93,7 +92,7 @@ Los resultados futuros deberán registrar: commit de código, hash del dataset, 
 
 ## Estado del experimento
 
-- Reproducción de A frente a la referencia de validación cruzada: completada (ROC AUC medio de referencia 0,831216; diferencia de +6,4·10⁻¹¹). Solo se comprobó la validación cruzada; no se recalcularon las métricas de test.
+- Validación cruzada de A frente a la referencia (ROC AUC medio de referencia 0,831216; diferencia de +6,4·10⁻¹¹). Solo se comprobó la validación cruzada; no se recalcularon las métricas de test.
 - Experimento principal (escenarios A, B, C y D) y análisis de robustez: ejecutados. Resultados en `resultados/informe_resultados_y_decision.md`.
 
 ## Resultados y limitaciones
@@ -113,8 +112,7 @@ Este experimento no constituye una mejora concluyente ni una validación externa
 - No se calculó una métrica agrupada fuera de pliegue, porque no se conservaron las predicciones individuales.
 - El dataset no tiene fechas: no puede verificarse que el salario observado precede al abandono.
 - En IRP, Human Resources usa la mediana global de respaldo en el pliegue 3 (28 observaciones de entrenamiento).
-- El test ya fue observado en análisis previos. Cualquier evaluación final será confirmatoria y está pendiente.
+- El test ya fue observado en análisis previos. Cualquier evaluación final será confirmatoria. No se ha realizado una evaluación final en test.
 - Técnicas: el transformador no valida el tipo de `JobRole`, acepta booleanos como valores numéricos y debe colocarse antes del `ColumnTransformer`. Los archivos del proyecto no registran el motivo de esa disposición.
-- La comprobación de control negativo realizada durante el desarrollo no se conserva como archivo del repositorio.
 
-Documentación de cierre académico: `cierre_academico/` (memoria, resumen ejecutivo y matriz de trazabilidad).
+Documentación de cierre académico: `cierre_academico/` (memoria y resumen ejecutivo). La matriz de trazabilidad no forma parte del repositorio público: se conserva como copia local privada fuera de Git.

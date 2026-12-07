@@ -4,3 +4,11 @@ __pycache__/
 Thumbs.db
 *.tmp
 Notebook/Guia ML/
+
+# Archivos locales privados retirados del seguimiento de Git (Fase A, 2026-12-07).
+# Permanecen en el disco local y no deben incorporarse a ningun commit.
+/experimentos/feature_engineering/cierre_academico/matriz_trazabilidad_feature_engineering.md
+/experimentos/feature_engineering/reproduccion_A/log_reproduccion_A.txt
+
+# Resultado local de la reproducción del escenario A (no forma parte del repositorio público).
+/experimentos/feature_engineering/reproduccion_A/resultado_reproduccion_A.json

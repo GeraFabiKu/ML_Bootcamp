@@ -1,6 +1,6 @@
 # Resultados de A, B, C y D y decisión
 
-**Estado:** resultados de validación cruzada sobre `train.csv`. **No se ha ejecutado el test final.** Pendiente de revisión antes de cualquier evaluación de test.
+**Estado:** resultados de validación cruzada sobre `train.csv`. **No se ha ejecutado el test final.**
 
 ## Comprobaciones previas
 
@@ -8,7 +8,7 @@
 - `MonthlyIncome` positivo y finito; `JobRole` sin nulos y de tipo texto en todo el entrenamiento.
 - Escenarios A, B, C y D: transformadores antes del `ColumnTransformer`; `IngresoRelativoPuesto` nunca dentro de él (verificado en código).
 - Columnas transformadas: A y B 51; C y D 52.
-- Control de reproducción: media de A = 0,831216385, igual a la referencia previa de A (diferencia +6,4·10⁻¹¹).
+- Validación cruzada de A: media 0,831216385, igual a la referencia de validación cruzada (diferencia +6,4·10⁻¹¹).
 
 ## Datos de validación
 
@@ -109,11 +109,10 @@ B tiene Δ media positiva en las cuatro semillas, pero por debajo de 0,005 en tr
 
 ## Integridad
 
-- **Archivos originales protegidos** (`train.csv`, dataset limpio, modelo de producción, notebook original, `funciones.py`, `requirements.txt`): sus hashes coinciden con la línea base previa a la ejecución.
-- **Archivos de resultados:** no existe una línea base de hashes anterior a la ejecución, así que su integridad posterior no puede certificarse mediante hashes históricos. Sus fechas de modificación son anteriores a este informe.
 - `test.csv` no se cargó como conjunto de datos analítico.
 - No se utilizó para entrenar.
 - No se utilizó para seleccionar variables.
 - No se utilizó para ajustar hiperparámetros.
 - No se utilizó para evaluar modelos.
+- No se utilizó para evaluar ni seleccionar los escenarios A, B, C y D.
 - Sus bytes sí se leyeron para calcular SHA-256 y comprobar la integridad del archivo.
