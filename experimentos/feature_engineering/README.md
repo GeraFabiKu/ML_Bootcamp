@@ -1,4 +1,4 @@
-# Experimento de Feature Engineering (NO OFICIAL)
+# Experimento de Feature Engineering
 
 **Estado:** validación cruzada de A y escenarios A, B, C y D ejecutados con validación cruzada de cinco pliegues sobre `train.csv`; escenario B seleccionado conforme a la regla fijada antes de ejecutar; la mejora es modesta y no equivale a una validación externa. El test ya se había observado en análisis previos; no se usó para seleccionar escenarios y su evaluación final no se ha ejecutado. La documentación de cierre académico está disponible en `cierre_academico/`.
 **Fecha de creación de esta carpeta:** 2026-12-04. **Última actualización documental:** 2026-12-06.
@@ -115,4 +115,4 @@ Este experimento no constituye una mejora concluyente ni una validación externa
 - El test ya fue observado en análisis previos. Cualquier evaluación final será confirmatoria. No se ha realizado una evaluación final en test.
 - Técnicas: el transformador no valida el tipo de `JobRole`, acepta booleanos como valores numéricos y debe colocarse antes del `ColumnTransformer`. Los archivos del proyecto no registran el motivo de esa disposición.
 
-Documentación de cierre académico: `cierre_academico/` (memoria y resumen ejecutivo). Esta documentación cubre el diseño, los resultados y el cierre académico del experimento.
+Documentación de cierre académico: `cierre_academico/` (memoria técnica). Esta documentación cubre el diseño, los resultados y el cierre académico del experimento.
